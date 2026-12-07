@@ -1,6 +1,6 @@
 import type { ReactNode } from "react";
+import Breadcrumbs from "@/components/Breadcrumbs";
 
-/* ---------- Tipe data ---------- */
 type Peminjaman = {
   id: number;
   judul: string;
@@ -38,7 +38,6 @@ const dataPengembalian: Pengembalian[] = [
   
 ];
 
-/* ---------- Komponen kecil ---------- */
 const badgeStyle: Record<string, string> = {
   Dipinjam: "bg-blue-50 text-blue-700 ring-blue-600/20",
   "Jatuh Tempo": "bg-red-50 text-red-700 ring-red-600/20",
@@ -135,7 +134,6 @@ function Section({
   );
 }
 
-/* ---------- Definisi kolom ---------- */
 const kolomPeminjaman: Column<Peminjaman>[] = [
   { header: "No", render: (_, i) => i + 1 },
   { header: "Judul Buku", render: (r) => <span className="font-medium text-gray-900">{r.judul}</span> },
@@ -160,25 +158,20 @@ const kolomPengembalian: Column<Pengembalian>[] = [
   { header: "Status", render: (r) => <StatusBadge status={r.status} /> },
 ];
 
-/* ---------- Halaman ---------- */
 export default function AktivitasPage() {
-  // TODO: ambil data asli di sini, mis. const dataPeminjaman = await getPeminjaman();
   return (
     <main className="flex-1 bg-white text-gray-900">
-      {/* Judul */}
-      <section className="bg-gradient-to-b from-[#f3f7fb] to-white">
-        <div className="mx-auto max-w-3xl px-6 pt-14 pb-10 text-center sm:pt-20 sm:pb-14">
-          <p className="text-sm font-medium tracking-widest text-[#14497d] uppercase">
-            Perpustakaan MOA
-          </p>
+    <Breadcrumbs />
+
+      <section className="bg-white">
+        <div className="mx-auto max-w-3xl px-6 pt-14 pb-10 text-center sm:pt-10 sm:pb-14">
           <h1 className="mt-3 text-3xl font-semibold sm:text-4xl">Aktivitas</h1>
           <p className="mx-auto mt-3 max-w-xl text-base leading-relaxed text-gray-600 sm:text-lg">
-            Pantau peminjaman, perpanjangan, dan pengembalian buku digital Anda.
+            Pantau peminjaman, perpanjangan, dan pengembalian Anda.
           </p>
         </div>
       </section>
 
-      {/* Tabel */}
       <div className="mx-auto max-w-5xl px-6 pb-16 sm:pb-24">
         <Section title="Peminjaman" desc="Kelola peminjaman buku digital Anda di sini!">
           <DataTable

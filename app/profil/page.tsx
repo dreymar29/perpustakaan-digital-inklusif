@@ -2,8 +2,10 @@
 "use client";
 
 import { useState } from "react";
+import { useParams, useRouter } from "next/navigation";
 
 export default function ProfilPage() {
+  const router = useRouter();
   const [user, setUser] = useState({
     nama: "Mara Denaya",
     email: "maradenaya@email.com",
@@ -15,13 +17,15 @@ export default function ProfilPage() {
   return (
     <main className="min-h-screen bg-gray-50 px-4 py-10">
       <div className="max-w-4xl mx-auto">
+         <button
+          onClick={() => router.push("/")}
+          className="mb-8 text-[#14497d] hover:text-[#14497d]/80 font-medium">
+          ◀ Kembali
+         </button>
+
         <h1 className="text-3xl font-bold text-gray-900 mb-2">
           Profil Pengguna
         </h1>
-
-        <p className="text-gray-600 mb-8">
-          Kelola informasi akun MOA Digital Library kamu.
-        </p>
 
         <section className="bg-white rounded-2xl shadow-sm border p-6 sm:p-8">
           <div className="flex flex-col sm:flex-row items-center gap-5 mb-8">

@@ -6,6 +6,7 @@ import SearchBar from "@/components/SearchBar";
 import BookCard from "@/components/BookCard";
 import BookSkeleton from "@/components/BookSkeleton";
 import booksData from "@/data/books.json";
+import Breadcrumbs from "@/components/Breadcrumbs";
 
 type Book = (typeof booksData)[number];
 
@@ -14,7 +15,6 @@ export default function OPAC() {
   const [isLoading, setIsLoading] = useState(true);
   const [books, setBooks] = useState<Book[]>([]);
 
-  // Simulasi pengambilan data asynchronous
   useEffect(() => {
     const timer = setTimeout(() => {
       setBooks(booksData);
@@ -31,9 +31,10 @@ export default function OPAC() {
   );
 
   return (
-    <main className="min-h-screen bg-white px-4 py-6 sm:px-6 sm:py-8">
+  <main className="flex-1 bg-white">
+  <Breadcrumbs />
 
-      {/* Judul Halaman */}
+    <section className="min-h-screen bg-white px-4 py-6 sm:px-4 sm:py-10">
       <section className="text-center pt-6 sm:pt-10">
         <h1 className="text-2xl sm:text-3xl font-bold text-gray-900">
           Katalog Koleksi Buku
@@ -44,7 +45,6 @@ export default function OPAC() {
         </p>
       </section>
 
-      {/* Search Bar */}
       <section className="w-full max-w-2xl mx-auto mt-8">
         <SearchBar
           placeholder="Cari judul buku atau nama penulis..."
@@ -54,7 +54,6 @@ export default function OPAC() {
         />
       </section>
 
-      {/* Daftar Koleksi Buku */}
       <section className="w-full max-w-6xl mx-auto mt-12 sm:mt-16">
 
         <h2 className="text-lg sm:text-xl font-bold text-gray-900 mb-6">
@@ -91,7 +90,8 @@ export default function OPAC() {
 
         </div>
       </section>
+    </section>
 
-    </main>
+  </main>
   );
 }

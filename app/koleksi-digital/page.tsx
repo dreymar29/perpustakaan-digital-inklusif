@@ -1,9 +1,11 @@
 import Link from "next/link";
+import Breadcrumbs from "@/components/Breadcrumbs";
+
 
 const collections = [
   {
     title: "E-Journal",
-    desc: "Kumpulan jurnal ilmiah elektronik dari berbagai bidang ilmu, dapat dibaca dan diunduh kapan saja.",
+    desc: "Kumpulan jurnal ilmiah dari berbagai bidang ilmu, dapat dibaca dan diunduh kapan saja.",
     href: "#",
     icon: (
       <path
@@ -18,7 +20,7 @@ const collections = [
   },
   {
     title: "E-Resources",
-    desc: "Sumber informasi digital seperti e-book, basis data, dan materi pembelajaran untuk menunjang studi.",
+    desc: "Sumber informasi digital untuk menunjang studi.",
     href: "#",
     icon: (
       <path
@@ -32,7 +34,7 @@ const collections = [
   },
   {
     title: "E-Repository",
-    desc: "Arsip karya ilmiah sivitas akademika, termasuk skripsi, tesis, laporan penelitian, dan publikasi.",
+    desc: "Arsip karya ilmiah sivitas akademika.",
     href: "#",
     icon: (
       <path
@@ -50,12 +52,10 @@ const collections = [
 export default function KoleksiDigitalPage() {
   return (
     <main className="flex-1 bg-white text-gray-900">
-      {/* Judul */}
-      <section className="bg-gradient-to-b from-[#f3f7fb] to-white">
-        <div className="mx-auto max-w-3xl px-6 pt-14 pb-10 text-center sm:pt-20 sm:pb-14">
-          <p className="text-sm font-medium tracking-widest text-[#14497d] uppercase">
-            Perpustakaan MOA
-          </p>
+    <Breadcrumbs />
+    
+      <section className="bg-white">
+        <div className="mx-auto max-w-3xl px-6 pt-14 pb-10 text-center sm:pt-10 sm:pb-14">
           <h1 className="mt-3 text-3xl font-semibold sm:text-4xl">
             Koleksi Digital
           </h1>
@@ -90,7 +90,7 @@ export default function KoleksiDigitalPage() {
                   className="ml-1 transition group-hover:translate-x-1"
                   aria-hidden="true"
                 >
-                  →
+                  ▶︎
                 </span>
               </span>
             </Link>

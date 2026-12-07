@@ -4,6 +4,7 @@ import { useEffect, useState } from "react";
 import { useParams, useRouter } from "next/navigation";
 import Image from "next/image";
 import booksData from "@/data/books.json";
+import Breadcrumbs from "@/components/Breadcrumbs";
 
 type Book = (typeof booksData)[number];
 
@@ -74,12 +75,13 @@ export default function DetailBuku() {
 
   return (
     <main className="min-h-screen bg-white px-5 py-10">
+    
       <div className="max-w-5xl mx-auto">
         <button
           onClick={() => router.push("/katalog")}
           className="mb-8 text-[#14497d] hover:text-[#14497d]/80 font-medium"
         >
-          ← Kembali
+          ◀ Kembali
         </button>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-10 items-start">

@@ -109,7 +109,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="mx-auto max-w-2xl px-6 pt-6 pb-14 text-center sm:pt-4 sm:pb-15">
+      <section className="mx-auto max-w-2xl px-6 pt-6 pb-14 text-center sm:pt-2 sm:pb-15">
         <h2 className="text-2xl font-semibold sm:text-3xl">Siap mulai membaca?</h2>
         <p className="mt-3 text-gray-600">
           Kami sangat mengapresiasi seluruh minat literasi kamu!

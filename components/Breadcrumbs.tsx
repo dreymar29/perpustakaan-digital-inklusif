@@ -5,7 +5,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 
 const pageNames: Record<string, string> = {
-  about: "Tentang Kami",
+  about: "About",
   katalog: "Katalog",
   "koleksi-digital": "Koleksi Digital",
   aktivitas: "Aktivitas",

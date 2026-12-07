@@ -101,7 +101,7 @@ export default function Home() {
               <span className="mt-4 inline-flex items-center text-sm font-medium text-[#14497d]">
                 Buka
                 <span className="ml-1 transition group-hover:translate-x-1" aria-hidden="true">
-                  →
+                  ▶︎
                 </span>
               </span>
             </Link>
@@ -110,7 +110,7 @@ export default function Home() {
       </section>
 
       <section className="mx-auto max-w-2xl px-6 pt-6 pb-14 text-center sm:pt-2 sm:pb-15">
-        <h2 className="text-2xl font-semibold sm:text-3xl">Siap mulai membaca?</h2>
+        <h2 className="text-2xl font-semibold sm:text-3xl">Mulai Eksplorasi?</h2>
         <p className="mt-3 text-gray-600">
           Kami sangat mengapresiasi seluruh minat literasi kamu!
         </p>

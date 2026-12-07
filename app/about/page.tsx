@@ -18,6 +18,18 @@ export default function AboutPage() {
             Disini, anda dapat mengakses E-Book, E-Journal, E-Resources, E-Repository dan riwayat aktivitas sirkulasi secara digital dan fleksibel.
             Siswa/i MOA wajib login untuk meminjam buku yang anda butuhkan agar data tetap terintegrasi dan tercatat aktivitas membaca.
           </p>
+
+          <h5 className="mt-6 text-lg font-semibold text-gray-900 text-justify">
+            Struktur Organisasi
+          </h5>
+          <p className="text-gray-900 text-justify mt-2">
+            👤 Kepala Perpustakaan: Dr. Surya Cendana <br />
+            👤 Kepala Pengelolaan dan Pengadaan: Yanto Cesaya <br />
+            👤 Staf Layanan: Bayu Camela <br />
+            👤 Staf IT: Teguh Kangayu <br />
+            👤 Staf Administrasi: Kamal Hasanudin
+          </p>
+
           <h5 className="mt-6 text-lg font-semibold text-gray-900 text-justify">
             Kontak
           </h5>

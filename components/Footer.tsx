@@ -26,18 +26,18 @@ export default function Footer() {
             </h3>
             <ul className="space-y-2 text-sm text-blue-100">
               <li>
-                <Link href="/" className="hover:text-white transition">
-                  Beranda
+                <Link href="#" className="hover:text-white transition">
+                  Malaka Olivia Academy School
                 </Link>
               </li>
               <li>
-                <Link href="/catalog" className="hover:text-white transition">
-                  Katalog
+                <Link href="#" className="hover:text-white transition">
+                  Pendaftaraan Siswa/i Baru
                 </Link>
               </li>
               <li>
-                <Link href="/about" className="hover:text-white transition">
-                  Tentang Kami
+                <Link href="#" className="hover:text-white transition">
+                  Cabang MOA School
                 </Link>
               </li>
             </ul>

@@ -1,0 +1,40 @@
+
+[
+  {
+    "id": 1,
+    "title": "Bumi Manusia (Lentera Dipantara)",
+    "author": "Pramoedya Ananta Toer",
+    "category": "Sejarah",
+    "nomorpanggil": "800 PRA",
+    "isAvailable": true,
+    "image": "/images/BUMI MANUSIA.jpg"
+  },
+  {
+    "id": 2,
+    "title": "Anak Semua Bangsa (Lentera Dipantara)",
+    "author": "Pramoedya Ananta Toer",
+    "category": "Sejarah",
+    "nomorpanggil": "800 PRA",
+    "isAvailable": false,
+    "image": "/images/ANAK SEMUA BANGSA.jpg"
+  },
+  {
+    "id": 3,
+    "title": "Jejak Langkah (Lentera Dipantara)",
+    "author": "Pramoedya Ananta Toer",
+    "category": "Sejarah",
+    "nomorpanggil": "800 PRA",
+    "isAvailable": true,
+    "image": "/images/JEJAK LANGKAH.jpg"
+  },
+  
+  {
+    "id": 4,
+    "title": "Rumah Kaca (Lentera Dipantara)",
+    "author": "Pramoedya Ananta Toer",
+    "category": "Sejarah",
+    "nomorpanggil": "800 PRA",
+    "isAvailable": true,
+    "image": "/images/RUMAH KACA.jpg"
+  }
+]

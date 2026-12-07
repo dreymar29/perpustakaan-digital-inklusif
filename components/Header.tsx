@@ -40,10 +40,10 @@ export default function Header() {
         </Link>
 
         <Link
-          href="/login"
-          className="bg-[#23588d] text-white px-4 py-2 rounded-lg hover:bg-[#005A9C]"
+          href="/profil"
+          className="bg-white text-white px-4 py-2 rounded-lg hover:bg-white/80 transition"
         >
-          Login
+          👤
         </Link>
       </nav>
 

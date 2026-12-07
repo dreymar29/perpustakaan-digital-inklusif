@@ -15,13 +15,11 @@ export default function SearchBar({
   const [searchTerm, setSearchTerm] = useState("");
 
   const handleSearch = (rawValue: string) => {
-    // Memperbarui state input
+
     setSearchTerm(rawValue);
 
-    // Normalisasi input sesuai Postel's Law
     const normalizedQuery = rawValue.trim().toLowerCase();
 
-    // Mengirim hasil pencarian ke halaman katalog
     onSearchChange(normalizedQuery);
   };
 
